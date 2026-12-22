@@ -1,0 +1,20 @@
+# Локальные настройки и ключи
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+.local/
+
+# Сырые журналы храним локально, в репозиторий добавляем проверенные материалы
+**/runs/private/
+**/raw-logs/
+*.log
+
+# Среда разработки
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
